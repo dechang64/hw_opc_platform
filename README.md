@@ -1,6 +1,10 @@
-# HW-OPC 国产化智能体硬件技术转移专用平台 v1.0
+# HW-OPC 国产化智能体硬件技术转移专用平台 v1.1（Streamlit版）
 
 > 从论文到产品 · 从算法到硬件 · 全链条AI赋能
+
+> ⚠️ **功能冻结声明**：本Streamlit版为轻量演示/教学版，不再新增功能。
+> 完整全栈版本（React 19 + FastAPI + Docker）请前往：
+> **[suzhou-tt-research](https://github.com/dechang64/suzhou-tt-research)**
 
 ## 🚀 快速开始
 
